@@ -1,0 +1,7 @@
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\bin\Debug\Jogo Ganhou Perdeu.exe.config
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\bin\Debug\Jogo Ganhou Perdeu.exe
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\bin\Debug\Jogo Ganhou Perdeu.pdb
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\obj\Debug\Jogo Ganhou Perdeu.csproj.AssemblyReference.cache
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\obj\Debug\Jogo Ganhou Perdeu.csproj.CoreCompileInputs.cache
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\obj\Debug\Jogo Ganhou Perdeu.exe
+C:\Users\Leticia\source\repos\Jogo Ganhou Perdeu\Jogo Ganhou Perdeu\obj\Debug\Jogo Ganhou Perdeu.pdb
